@@ -12,13 +12,13 @@ Squak, a yelp inspired site, is a site for users to share, review, and rate whac
 * Main Page 
 * Generates a foods page by ID grabbed from seeded DB
 
-### 4. Reviews and Ratings
+### 3. Reviews and Ratings
 * Full CRUD operations
 * Posted on the individual food's page
 * Allow reviews and ratings on foods from signed in users.
 * Allow users to see reviews and ratings left by other users.
 
-### 5. Search / filters
+### 4. Search / filters
 * Search and filter foods by keywords and categories
 ---
 
