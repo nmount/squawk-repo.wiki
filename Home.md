@@ -1,4 +1,4 @@
-Welcome to the Comic-Reads wiki!
+Welcome to the Squawks wiki!
 
 MVP List
 Squak, a yelp inspired site, is a site for users to share, review, and rate whacky food ideas, edible or otherwise.
